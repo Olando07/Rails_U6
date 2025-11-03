@@ -62,7 +62,7 @@ group :test do
   gem "selenium-webdriver"
 end
 
-gem "activeadmin", "~> 3.3"
+gem "activeadmin", "~> 3.4"
 
 gem "devise", "~> 4.9"
 
